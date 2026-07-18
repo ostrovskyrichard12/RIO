@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RIO | Pure Water. Perfected by Nature.</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700;900&family=Manrope:wght@300;500;700;900&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'Manrope', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            background-color: #07111C;
+            color: #F8FCFF;
+            overflow-x: hidden;
+        }
+        /* Custom Premium Glassmorphism styling */
+        .glass-premium {
+            background: rgba(248, 252, 255, 0.03);
+            backdrop-filter: blur(24px);
+            -webkit-backdrop-filter: blur(24px);
+            border: 1px solid rgba(248, 252, 255, 0.08);
+        }
+        /* Ultra Smooth Scroll Inertia Mimicry */
+        .scroll-reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .scroll-reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        /* Subtle continuous fluid animation for the hero bottle element */
+        @keyframes liquidFloat {
+            0% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-15px) rotate(2deg); }
+            100% { transform: translateY(0px) rotate(0deg); }
+        }
+        .fluid-float {
+            animation: liquidFloat 6s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased selection:bg-[#4DA6FF] selection:text-[#07111C]">
+
+    <div class="fixed inset-0 pointer-events-none z-50 opacity-[0.015] bg-[url('https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=100&q=80')]"></div>
+
+    <nav id="navbar" class="fixed top-0 left-0 w-full z-50 px-6 md:px-12 py-6 transition-all duration-500 bg-transparent">
+        <div class="max-w-7xl mx-auto flex items-center justify-between">
+            <a href="#" class="text-2xl font-black tracking-[0.3em] text-[#F8FCFF] hover:text-[#8ED8FF] transition-colors">RIO</a>
+            
+            <div class="hidden md:flex items-center gap-8 text-xs font-medium tracking-widest uppercase text-[#BCE9FF]">
+                <a href="#our-water" class="hover:text-[#F8FCFF] transition-colors relative group py-2">Our Water</a>
+                <a href="#source" class="hover:text-[#F8FCFF] transition-colors relative group py-2">Source</a>
+                <a href="#sustainability" class="hover:text-[#F8FCFF] transition-colors relative group py-2">Sustainability</a>
+                <a href="#faq" class="hover:text-[#F8FCFF] transition-colors relative group py-2">FAQ</a>
+            </div>
+
+            <div class="hidden md:block">
+                <button class="px-6 py-3 bg-[#F8FCFF] text-[#07111C] text-xs font-bold tracking-widest uppercase rounded-full hover:bg-[#8ED8FF] hover:scale-105 active:scale-95 transition-all shadow-lg shadow-[#4DA6FF]/10">
+                    Order Now
+                </button>
+            </div>
+
+            <button id="menu-btn" class="md:hidden text-[#F8FCFF] focus:outline-none">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+            </button>
+        </div>
+    </nav>
+
+    <div id="mobile-menu" class="fixed inset-0 z-40 bg-[#07111C] pt-24 px-6 hidden flex-col gap-6 text-xl tracking-wider font-light">
+        <a href="#our-water" class="border-b border-[#F8FCFF]/10 py-4 text-[#BCE9FF]">Our Water</a>
+        <a href="#source" class="border-b border-[#F8FCFF]/10 py-4 text-[#BCE9FF]">Source</a>
+        <a href="#sustainability" class="border-b border-[#F8FCFF]/10 py-4 text-[#BCE9FF]">Sustainability</a>
+        <a href="#faq" class="border-b border-[#F8FCFF]/10 py-4 text-[#BCE9FF]">FAQ</a>
+        <button class="mt-8 w-full py-4 bg-[#4DA6FF] text-[#07111C] rounded-full font-bold tracking-widest uppercase">Order Now</button>
+    </div>
+
+    <section class="relative h-screen flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <div class="absolute inset-0 bg-gradient-to-b from-transparent via-[#07111C]/40 to-[#07111C] z-10"></div>
+            <img 
+                src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1920&q=80" 
+                alt="Alpine Mountains" 
+                class="w-full h-full object-cover scale-105 filter brightness-75 contrast-125"
+            />
+        </div>
+
+        <div class="relative z-10 max-w-5xl mx-auto text-center px-4 flex flex-col items-center">
+            <span class="text-xs font-bold tracking-[0.5em] text-[#8ED8FF] uppercase mb-4 block">Epitome of Purity</span>
+            <h1 class="text-5xl md:text-8xl font-black tracking-tight leading-none mb-6 text-transparent bg-clip-text bg-gradient-to-b from-[#F8FCFF] to-[#BCE9FF]">
+                Pure Water.<br>Perfected by Nature.
+            </h1>
+            
+            <p class="text-base md:text-lg text-[#BCE9FF]/80 max-w-2xl font-light leading-relaxed mb-10">
+                Every drop begins deep within untouched alpine springs, naturally filtered through architectural rock formations for years before reaching your glass.
+            </p>
+
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#our-water" class="px-8 py-4 border border-[#F8FCFF]/20 rounded-full text-xs font-bold tracking-widest uppercase backdrop-blur-sm hover:bg-[#F8FCFF] hover:text-[#07111C] transition-all duration-300">
+                    Explore Story
+                </a>
+                <button class="px-8 py-4 bg-gradient-to-r from-[#4DA6FF] to-[#8ED8FF] text-[#07111C] rounded-full text-xs font-bold tracking-widest uppercase hover:opacity-90 transition-opacity shadow-lg shadow-[#4DA6FF]/20">
+                    Order RIO
+                </button>
+            </div>
+        </div>
+
+        <div class="absolute bottom-0 left-0 w-full overflow-hidden leading-[0] z-20">
+            <svg viewBox="0 0 1200 120" preserveAspectRatio="none" class="relative block w-full h-[60px] fill-[#07111C]">
+                <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V0C26.9,4.75,55.05,10.6,83.07,15.68,171.18,31.7,260.48,67.74,321.39,56.44Z"></path>
+            </svg>
+        </div>
+    </section>
+
+    <section id="our-water" class="py-24 md:py-36 px-6 max-w-7xl mx-auto scroll-reveal">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            <div class="relative aspect-[4/5] rounded-3xl overflow-hidden group">
+                <div class="absolute inset-0 bg-[#07111C]/20 group-hover:bg-transparent transition-colors duration-500 z-10"></div>
+                <img 
+                    src="https://images.unsplash.com/photo-1524413840807-0c3cb6fa808d?auto=format&fit=crop&w=1000&q=80" 
+                    alt="Glacier water flow" 
+                    class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                />
+            </div>
+
+            <div class="space-y-8">
+                <span class="text-xs font-bold tracking-[0.4em] text-[#4DA6FF] uppercase">The Sourcing Process</span>
+                <h2 class="text-4xl md:text-6xl font-black tracking-tight">Geologically Perfected.</h2>
+                <p class="text-base text-[#BCE9FF]/70 leading-relaxed font-light">
+                    RIO water escapes human touch until it fills your glass. Our protected source rests deep beneath tectonic granite sheets, allowing pure melted glacier water to filter slowly over decades.
+                </p>
+                
+                <div class="space-y-4 pt-4">
+                    <div class="p-6 rounded-2xl glass-premium flex gap-4 hover:border-[#4DA6FF]/30 transition-colors">
+                        <div class="text-sm font-bold text-[#8ED8FF]">01</div>
+                        <div>
+                            <h4 class="text-sm font-bold text-[#F8FCFF] tracking-wider mb-1">Natural Filtration</h4>
+                            <p class="text-xs text-[#BCE9FF]/60 leading-relaxed">Decades journeying through untouched porous volcanic alpine basins.</p>
+                        </div>
+                    </div>
+                    <div class="p-6 rounded-2xl glass-premium flex gap-4 hover:border-[#4DA6FF]/30 transition-colors">
+                        <div class="text-sm font-bold text-[#8ED8FF]">02</div>
+                        <div>
+                            <h4 class="text-sm font-bold text-[#F8FCFF] tracking-wider mb-1">Mineral Absorption</h4>
+                            <p class="text-xs text-[#BCE9FF]/60 leading-relaxed">Enriching organically with natural electrolytes, structural silica, and balanced pH levels.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-gradient-to-b from-[#07111C] via-[#0d2238] to-[#07111C] px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-20 scroll-reveal">
+                <h2 class="text-3xl md:text-5xl font-black tracking-tight mb-4">Uncompromising Standards</h2>
+                <p class="text-sm text-[#BCE9FF]/60 font-light">Why RIO represents the global pinnacle of structural hydration packaging and sourcing.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="p-8 rounded-3xl bg-[#07111C]/80 border border-[#F8FCFF]/5 backdrop-blur-xl flex flex-col justify-between transition-all duration-300 group hover:border-[#4DA6FF]/40 hover:-translate-y-2 relative overflow-hidden">
+                    <div class="mb-6 p-4 w-fit bg-[#F8FCFF]/5 rounded-2xl border border-[#F8FCFF]/10 text-[#4DA6FF]">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22a7 7 0 0 0 7-7c0-4.3-7-13-7-13S5 10.7 5 15a7 7 0 0 0 7 7z"/></svg>
+                    </div>
+                    <div>
+                        <h3 class="text-lg font-bold mb-2 tracking-wide text-[#F8FCFF]">Natural Minerals</h3>
+                        <p class="text-xs text-[#BCE9FF]/60 leading-relaxed font-light">High premium composition of magnesium and calcium without additive processing.</p>
+                    </div>
+                </div>
+                <div class="p-8 rounded-3xl bg-[#07111C]/80 border border-[#F8FCFF]/5 backdrop-blur-xl flex flex-col justify-between transition-all duration-300 group hover:border-[#4DA6FF]/40 hover:-translate-y-2 relative overflow-hidden">
+                    <div class="mb-6 p-4 w-fit bg-[#F8FCFF]/5 rounded-2xl border border-[#F8FCFF]/10 text-[#8ED8FF]">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg>
+                    </div>
+                    <div>
+                        <h3 class="text-lg font-bold mb-2 tracking-wide text-[#F8FCFF]">Crystal Purity</h3>
+                        <p class="text-xs text-[#BCE9FF]/60 leading-relaxed font-light">Rigorous continuous zero-point micro filtration ensures completely pristine structure.</p>
+                    </div>
+                </div>
+                <div class="p-8 rounded-3xl bg-[#07111C]/80 border border-[#F8FCFF]/5 backdrop-blur-xl flex flex-col justify-between transition-all duration-300 group hover:border-[#4DA6FF]/40 hover:-translate-y-2 relative overflow-hidden">
+                    <div class="mb-6 p-4 w-fit bg-[#F8FCFF]/5 rounded-2xl border border-[#F8FCFF]/10 text-[#BCE9FF]">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+                    </div>
+                    <div>
+                        <h3 class="text-lg font-bold mb-2 tracking-wide text-[#F8FCFF]">Balanced Taste</h3>
+                        <p class="text-xs text-[#BCE9FF]/60 leading-relaxed font-light">A naturally pristine alkaline signature balance measuring meticulously at 7.8 pH.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="source" class="py-24 md:py-36 px-6 max-w-7xl mx-auto scroll-reveal">
+        <div class="relative rounded-[40px] overflow-hidden bg-black aspect-[16/9] mb-16 shadow-2xl">
+            <div class="absolute inset-0 bg-gradient-to-t from-[#07111C] via-transparent to-transparent z-10"></div>
+            <img 
+                src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1600&q=80" 
+                alt="Alpine Sourcing Mountain Range" 
+                class="w-full h-full object-cover"
+            />
+            <div class="absolute bottom-8 left-8 md:bottom-12 md:left-12 z-20 max-w-md">
+                <span class="text-xs font-bold tracking-[0.3em] text-[#8ED8FF] uppercase mb-2 block">Origin Protected Area</span>
+                <h3 class="text-2xl md:text-4xl font-black text-white tracking-tight">The French Alps Horizon.</h3>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-8 text-center border-t border-[#F8FCFF]/10 pt-12">
+            <div>
+                <div class="text-3xl md:text-5xl font-black text-[#4DA6FF] tracking-tight">100%</div>
+                <div class="text-xs font-medium uppercase tracking-widest text-[#BCE9FF]/60 mt-2">Completely Natural</div>
+            </div>
+            <div>
+                <div class="text-3xl md:text-5xl font-black text-[#4DA6FF] tracking-tight">0%</div>
+                <div class="text-xs font-medium uppercase tracking-widest text-[#BCE9FF]/60 mt-2">Additives Added</div>
+            </div>
+            <div>
+                <div class="text-3xl md:text-5xl font-black text-[#4DA6FF] tracking-tight">7.8</div>
+                <div class="text-xs font-medium uppercase tracking-widest text-[#BCE9FF]/60 mt-2">Perfect pH Balance</div>
+            </div>
+            <div>
+                <div class="text-3xl md:text-5xl font-black text-[#4DA6FF] tracking-tight">340mg</div>
+                <div class="text-xs font-medium uppercase tracking-widest text-[#BCE9FF]/60 mt-2">Minerals Per Litre</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-[#050b12] border-y border-[#F8FCFF]/5 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            
+            <div class="space-y-8 z-10 scroll-reveal">
+                <span class="text-xs font-bold tracking-[0.4em] text-[#8ED8FF] uppercase">Premium Vessel Design</span>
+                <h2 class="text-4xl md:text-6xl font-black tracking-tight text-[#F8FCFF]">Luxury Glass Sculpture</h2>
+                <p class="text-sm text-[#BCE9FF]/70 leading-relaxed font-light">
+                    Every RIO glass bottle is individually molded utilizing shock-resistant lead-free borosilicate geometry to retain structured fluid integrity indefinitely.
+                </p>
+
+                <div class="space-y-4">
+                    <div class="p-4 border-l-2 border-[#4DA6FF] bg-[#F8FCFF]/5 rounded-r-xl">
+                        <h4 class="text-sm font-bold tracking-wide text-[#F8FCFF]">Ergonomic Sculpted Neck</h4>
+                        <p class="text-xs text-[#BCE9FF]/60 mt-1 font-light">Designed for a refined pouring speed match for elite mixology.</p>
+                    </div>
+                    <div class="p-4 border-l-2 border-[#4DA6FF] bg-[#F8FCFF]/5 rounded-r-xl">
+                        <h4 class="text-sm font-bold tracking-wide text-[#F8FCFF]">Sustainably Sourced Cap</h4>
+                        <p class="text-xs text-[#BCE9FF]/60 mt-1 font-light">Zero synthetic air ingress threading layout protecting chemical pure values.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="relative flex justify-center items-center h-[400px] md:h-[500px]">
+                <div class="absolute w-[280px] h-[280px] bg-[#4DA6FF] rounded-full blur-[140px] opacity-20"></div>
+                <img 
+                    src="https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=600&q=80" 
+                    alt="RIO Glass Artwork" 
+                    class="fluid-float w-[240px] h-[380px] object-cover rounded-2xl shadow-2xl border border-white/10 filter brightness-110"
+                />
+            </div>
+
+        </div>
+    </section>
+
+    <section id="sustainability" className="py-24 md:py-36 px-6 max-w-7xl mx-auto scroll-reveal">
+        <div class="max-w-7xl mx-auto px-6 py-24 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            <div class="space-y-8 order-2 lg:order-1">
+                <span class="text-xs font-bold tracking-[0.4em] text-[#8ED8FF] uppercase">Ecological Integrity</span>
+                <h2 class="text-4xl md:text-5xl font-black tracking-tight">Preserving what gives life.</h2>
+                <p class="text-sm text-[#BCE9FF]/70 leading-relaxed font-light">
+                    We understand luxurious aesthetics mean nothing without uncompromising environmental stewardship. RIO maintains complete carbon-neutral transport ecosystems globally.
+                </p>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div class="p-6 rounded-2xl border border-[#F8FCFF]/10 bg-[#F8FCFF]/5">
+                        <h4 class="text-sm font-bold tracking-wide mb-1 text-white">100% Recyclable Architecture</h4>
+                        <p class="text-xs text-[#BCE9FF]/60 leading-relaxed font-light">Infinite life cycles built natively into our custom molecular glass models.</p>
+                    </div>
+                    <div class="p-6 rounded-2xl border border-[#F8FCFF]/10 bg-[#F8FCFF]/5">
+                        <h4 class="text-sm font-bold tracking-wide mb-1 text-white">Zero Carbon Logistics</h4>
+                        <p class="text-xs text-[#BCE9FF]/60 leading-relaxed font-light">Optimized shipping and sorting networks minimizing ecological distribution footprints footprints.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="relative aspect-video lg:aspect-square rounded-3xl overflow-hidden order-1 lg:order-2">
+                <img 
+                    src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1000&q=80" 
+                    alt="Sustainable Forest Basin" 
+                    class="w-full h-full object-cover"
+                />
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="py-24 bg-gradient-to-t from-[#050b12] to-[#07111C] px-6">
+        <div class="max-w-3xl mx-auto">
+            <div class="text-center mb-16 scroll-reveal">
+                <h2 class="text-3xl md:text-4xl font-black tracking-tight mb-2">Frequently Answered Queries</h2>
+                <p class="text-xs text-[#BCE9FF]/60 uppercase tracking-widest font-semibold">Curated Details Regarding Our Luxury Experience</p>
+            </div>
+
+            <div class="space-y-4">
+                <div class="border border-[#F8FCFF]/10 rounded-2xl overflow-hidden glass-premium">
+                    <button class="faq-btn w-full p-6 text-left flex justify-between items-center hover:bg-[#F8FCFF]/5 transition-colors">
+                        <span class="font-bold text-sm md:text-base tracking-wide text-[#F8FCFF]">What defines RIO naturally occurring alkaline balance?</span>
+                        <svg class="faq-icon text-[#4DA6FF] transition-transform duration-300" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="faq-content max-h-0 opacity-0 overflow-hidden transition-all duration-300 ease-in-out">
+                        <p class="p-6 pt-0 text-xs md:text-sm text-[#BCE9FF]/70 leading-relaxed font-light border-t border-[#F8FCFF]/5">
+                            Unlike mass market synthetic industrial waters, RIO achieves its structural pH balance organically via deep filtration through porous mineral rocks across several decades.
+                        </p>
+                    </div>
+                </div>
+                <div class="border border-[#F8FCFF]/10 rounded-2xl overflow-hidden glass-premium">
+                    <button class="faq-btn w-full p-6 text-left flex justify-between items-center hover:bg-[#F8FCFF]/5 transition-colors">
+                        <span class="font-bold text-sm md:text-base tracking-wide text-[#F8FCFF]">Where does the global distribution process originate?</span>
+                        <svg class="faq-icon text-[#4DA6FF] transition-transform duration-300" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="faq-content max-h-0 opacity-0 overflow-hidden transition-all duration-300 ease-in-out">
+                        <p class="p-6 pt-0 text-xs md:text-sm text-[#BCE9FF]/70 leading-relaxed font-light border-t border-[#F8FCFF]/5">
+                            Every vessel is bottled directly at our source location within protected valleys situated deeply inside the crystalline French Alpine ranges.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="relative py-24 md:py-36 overflow-hidden text-center px-6">
+        <div class="absolute inset-0 z-0">
+            <div class="absolute inset-0 bg-[#07111C]/80 z-10"></div>
+            <img 
+                src="https://images.unsplash.com/photo-1555412654-72a95a495858?auto=format&fit=crop&w=1600&q=80" 
+                alt="Water Physics" 
+                class="w-full h-full object-cover filter brightness-50"
+            />
+        </div>
+
+        <div class="relative z-10 max-w-4xl mx-auto space-y-8 scroll-reveal">
+            <h2 class="text-4xl md:text-7xl font-black tracking-tight text-[#F8FCFF]">Experience Pure Perfection.</h2>
+            <p class="text-sm md:text-base text-[#BCE9FF]/70 max-w-xl mx-auto font-light">
+                Indulge in hydration architecturally optimized by natural geological processes. Delivered straight from protected mountaintops directly into your contemporary lifestyle space.
+            </p>
+            <button class="px-10 py-5 bg-[#F8FCFF] text-[#07111C] font-bold text-xs tracking-[0.2em] uppercase rounded-full inline-flex items-center gap-2 shadow-2xl hover:bg-[#8ED8FF] transition-all duration-300 hover:scale-105 active:scale-95">
+                Order RIO Hydration
+            </button>
+        </div>
+    </section>
+
+    <footer class="bg-[#040a10] text-[#BCE9FF]/60 text-xs border-t border-[#F8FCFF]/5 py-12 px-6 md:px-12">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="flex flex-col items-center md:items-start gap-2">
+                <span class="text-xl font-black tracking-[0.4em] text-[#F8FCFF]">RIO</span>
+                <p class="font-light text-[10px] tracking-widest uppercase text-slate-500">The Pinnacle Ultra Luxury Hydration Brand</p>
+            </div>
+            
+            <div class="flex gap-6 text-[11px]">
+                <a href="#" class="hover:text-[#F8FCFF] transition-colors">Privacy Policy</a>
+                <a href="#" class="hover:text-[#F8FCFF] transition-colors">Terms of Luxury Service</a>
+            </div>
+
+            <p class="font-light text-[10px]">
+                &copy; 2026 RIO Water Inc. All architecture reserved globally.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // Transparent to Blur-Glass Nav Transition
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                nav.classList.remove('bg-transparent', 'py-6');
+                nav.classList.add('glass-premium', 'py-4', 'shadow-xl');
+            } else {
+                nav.classList.remove('glass-premium', 'py-4', 'shadow-xl');
+                nav.classList.add('bg-transparent', 'py-6');
+            }
+        });
+
+        // Mobile Dropdown Menu Controller
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuBtn.addEventListener('click', () => {
+            if(mobileMenu.classList.contains('hidden')) {
+                mobileMenu.classList.remove('hidden');
+                mobileMenu.classList.add('flex');
+            } else {
+                mobileMenu.classList.remove('flex');
+                mobileMenu.classList.add('hidden');
+            }
+        });
+
+        // Premium Scroll Entrance Animation Logic (Intersection Observer)
+        const observerOptions = { threshold: 0.1, rootMargin: "0px 0px -50px 0px" };
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, observerOptions);
+        document.querySelectorAll('.scroll-reveal').forEach(el => observer.observe(el));
+
+        // Accordion Selection Mechanism
+        document.querySelectorAll('.faq-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const content = btn.nextElementSibling;
+                const icon = btn.querySelector('.faq-icon');
+                
+                if (content.style.maxHeight && content.style.maxHeight !== '0px') {
+                    content.style.maxHeight = '0px';
+                    content.style.opacity = '0';
+                    icon.style.transform = 'rotate(0deg)';
+                } else {
+                    // Reset all other panels first
+                    document.querySelectorAll('.faq-content').forEach(c => {
+                        c.style.maxHeight = '0px';
+                        c.style.opacity = '0';
+                    });
+                    document.querySelectorAll('.faq-icon').forEach(i => i.style.transform = 'rotate(0deg)');
+                    
+                    content.style.maxHeight = content.scrollHeight + 'px';
+                    content.style.opacity = '1';
+                    icon.style.transform = 'rotate(180deg)';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
